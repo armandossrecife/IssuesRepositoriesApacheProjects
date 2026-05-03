@@ -4,6 +4,13 @@ This repository contains a Google Colab workflow for mining an Apache software p
 
 You can use the current script is configured for the **Apache ActiveMQ** project as base template of script and you can adapt to the other project (Cassandra, Hadoop and Kafka).
 
+## Full scripts
+
+* ../my_analysis_activemq.ipynb
+* ../my_analysis_cassandra.ipynb
+* ../my_analysis_hadoop.ipynb
+* ../my_analysis_kafka.ipynb
+
 ## Overview
 
 The notebook automates part of an empirical software engineering workflow focused on repository mining and issue analysis. It collects commit history from a GitHub repository, retrieves related issues from Apache Jira, identifies commits that modify critical source files, extracts SATD-related evidence from commit messages and code diffs, and prepares issue files for manual or semi-automatic inspection.
